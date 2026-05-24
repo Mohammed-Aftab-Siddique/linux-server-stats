@@ -47,5 +47,5 @@ Total Disk Usage (Free / Used): 85.26% / 11.00%
    2514 Privileged Cont  1.2
 ```
 
-## Project URL
-Link: https://github.com/Mohammed-Aftab-Siddique/linux-server-stats/blob/main/server-stats.sh
+## Project Page
+URL: https://roadmap.sh/projects/server-stats
