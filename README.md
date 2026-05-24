@@ -46,3 +46,6 @@ Total Disk Usage (Free / Used): 85.26% / 11.00%
    2084 cinnamon         1.2
    2514 Privileged Cont  1.2
 ```
+
+## Project URL
+Link: https://github.com/Mohammed-Aftab-Siddique/linux-server-stats/blob/main/server-stats.sh
