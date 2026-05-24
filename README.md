@@ -1,6 +1,4 @@
 # linux-server-stats
-
-# Info
 This is a simple script which provides following information about a server:
 - Total CPU usage
 - Total memory usage (Free vs Used including percentage)
@@ -10,25 +8,25 @@ This is a simple script which provides following information about a server:
 
 # Installation
 Clone the repository:
-'''
+```bash
 git clone https://github.com/Mohammed-Aftab-Siddique/linux-server-stats.git
-'''
+```
 
 Change directory:
-'''
+```bash
 cd linux-server-stats
-'''
+```
 
 Provide executible permission to the script file:
-'''
+```bash
 chmod +x linux-server-stats.sh
-'''
+```
 
 # Run the script
-To run the script type './linux-server-stats.sh' and enjoy.
+To run the script type `./linux-server-stats.sh` and enjoy.
 
 # Sample Output
-'''
+```bash
 Total CPU Usage: 2.90%
 Total Memory Usage (Free / Used): 69.17% / 20.66%
 Total Disk Usage (Free / Used): 85.26% / 11.00%
@@ -47,4 +45,4 @@ Total Disk Usage (Free / Used): 85.26% / 11.00%
    2742 Isolated Web Co  1.4
    2084 cinnamon         1.2
    2514 Privileged Cont  1.2
-'''
+```
